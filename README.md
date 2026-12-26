@@ -1,6 +1,6 @@
 # नमस्ते, I’m Chhatramani Yadav
 
-**AI engineer and researcher based in Nepal**
+**Aspiring AI engineer & Computer Engineering Student in Nepal**
 
 I build Nepali language models, document retrieval systems and AI agents. One question guides my work on legal AI in Nepal. **Can a model find the right provision and explain the exception that changes the answer?**
 
