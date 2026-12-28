@@ -10,7 +10,6 @@ I build Nepali language models, document retrieval systems and AI agents. One qu
 
 | Project | What you can explore |
 | --- | --- |
-| [LipiKhol · लिपिखोल](https://github.com/chhatramani01/lipikhol) | Recover searchable Unicode from legacy Nepali fonts, PDFs and scans. [Try the converter](https://chhatramani01.github.io/lipikhol/) |
 | [NyayaLM v0.5](https://github.com/chhatramani01/NyayaLM_v0.5_Gemma3n4B-4bit) | Explore a 4-bit Gemma 3n fine-tuning experiment for offline legal Q&A using 10,980 question–answer pairs from 61 documents. |
 | [Nepal Legal Benchmark](https://github.com/chhatramani01/nepal-legal-benchmark-20task) | Evaluate legal language models on 2,100 bilingual examples across 20 tasks. |
 | [General Nepali Language Benchmark](https://github.com/chhatramani01/general-nepali-language-benchmark) | Test how models understand, generate and reason in Nepali with 2,600 examples across 20 tasks. |
